@@ -46,19 +46,3 @@ Each run writes the benchmark artifacts into `outputs/`:
 
 The main reading pattern is straightforward: look for where the frozen baseline's rolling accuracy drops, compare how quickly the online models recover, and then line that up with the ADWIN and DDM markers.
 
-## Run
-
-```bash
-cd /Users/gokulnambiar/Codex/drift_adaptation_pipeline
-python3.12 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python data/download_datasets.py
-python main.py
-```
-
-For a quicker smoke run:
-
-```bash
-python main.py --max-samples 50000 --snapshot-interval 100
-```
