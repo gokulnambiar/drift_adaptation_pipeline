@@ -1,0 +1,6 @@
+numpy>=1.26,<3.0
+pandas>=2.2,<3.0
+matplotlib>=3.8,<4.0
+scikit-learn>=1.4,<1.9
+river>=0.21,<0.24
+typing-extensions>=4.12,<5.0

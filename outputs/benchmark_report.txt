@@ -1,0 +1,11 @@
+Streaming Drift Adaptation Benchmark
+
+ELEC2
+- static_logreg: cumulative_accuracy=0.6512, rolling_accuracy=0.6470, cumulative_f1=0.3277, ADWIN=47, DDM=38
+- online_logreg: cumulative_accuracy=0.8748, rolling_accuracy=0.8850, cumulative_f1=0.8510, ADWIN=47, DDM=38
+- hoeffding_tree: cumulative_accuracy=0.7895, rolling_accuracy=0.8010, cumulative_f1=0.7437, ADWIN=47, DDM=38
+
+AIRLINES
+- static_logreg: cumulative_accuracy=0.5975, rolling_accuracy=0.6040, cumulative_f1=0.4673, ADWIN=76, DDM=25
+- online_logreg: cumulative_accuracy=0.6091, rolling_accuracy=0.5840, cumulative_f1=0.5489, ADWIN=76, DDM=25
+- hoeffding_tree: cumulative_accuracy=0.6058, rolling_accuracy=0.5510, cumulative_f1=0.4805, ADWIN=76, DDM=25

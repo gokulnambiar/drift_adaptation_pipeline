@@ -1,0 +1,12 @@
+{
+  "elec2": {
+    "source": "river.datasets.Elec2",
+    "description": "Electricity pricing stream from River",
+    "path": "/Users/gokulnambiar/Codex/drift_adaptation_pipeline/data/raw/elec2.csv"
+  },
+  "airlines": {
+    "source": "sklearn.datasets.fetch_openml(data_id=1169)",
+    "description": "Airlines delay stream from OpenML dataset 1169",
+    "path": "/Users/gokulnambiar/Codex/drift_adaptation_pipeline/data/raw/airlines.csv"
+  }
+}
